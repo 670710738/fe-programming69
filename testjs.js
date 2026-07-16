@@ -5,4 +5,4 @@ function greet(name) {
 }
 
 // เรียกใช้ฟังก์ชันพร้อมส่งค่าพารามิเตอร์
-greet("Alice"); 
+greet("Alice");  
